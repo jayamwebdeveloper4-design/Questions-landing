@@ -15,7 +15,7 @@ const siteUrl = env.VITE_SITE_URL || Url;
 
 
 export const APP_SIGNUP_URL =`${Url}/quotation-generation-saas/register`;
-export const APP_LOGIN_URL = `${Url}/quotation-generation-saas/login`;
+export const APP_LOGIN_URL = `${Url}/quotation-generation-saas/Userlogin`;
 
 
 
